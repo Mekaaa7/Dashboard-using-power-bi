@@ -1,2 +1,2 @@
 # Dashboard-using-power-bi
-business
+Build an interactive dashboard using power BI
